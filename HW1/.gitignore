@@ -1,0 +1,4 @@
+/.mongo-rs-data/
+node_modules/
+dist/
+.env
